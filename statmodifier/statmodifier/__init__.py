@@ -1,1 +1,43 @@
-from .core import *  # noqa: F401,F403
+"""statmodifier：三阶段属性修饰栈（来源互斥 + 快照回滚），仅标准库。"""
+
+from .core import (
+    STAGES,
+    STAGE_ADD,
+    STAGE_MUL,
+    GroupError,
+    InvalidBaseError,
+    InvalidModifierValueError,
+    InvalidNameError,
+    InvalidPriorityError,
+    InvalidSourceGroupError,
+    InvalidStageError,
+    Modifier,
+    ModifierError,
+    Snapshot,
+    SnapshotError,
+    SourceGroupError,
+    StageError,
+    StatModifier,
+    StatModifierError,
+)
+
+__all__ = [
+    "StatModifier",
+    "Modifier",
+    "Snapshot",
+    "StatModifierError",
+    "ModifierError",
+    "InvalidBaseError",
+    "InvalidNameError",
+    "InvalidStageError",
+    "StageError",
+    "InvalidModifierValueError",
+    "InvalidSourceGroupError",
+    "SourceGroupError",
+    "GroupError",
+    "InvalidPriorityError",
+    "SnapshotError",
+    "STAGE_ADD",
+    "STAGE_MUL",
+    "STAGES",
+]
